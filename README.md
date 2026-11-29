@@ -1,8 +1,8 @@
 # Auction.com + Xome + Hubzu Foreclosure Scraper
 
-<a href="https://apify.com/kazkn/foreclosure-auction-listings"><img src="assets/foreclosure-auction-scraper-auction-com-xome-hubzu-hero.jpg" width="760" alt="Auction.com, Xome and Hubzu foreclosure auction listings merged into one clean, deduplicated spreadsheet with bids, discount and days to auction" /></a>
+<a href="https://apify.com/kazkn/foreclosure-auction-listings?fpr=8fp2od"><img src="assets/foreclosure-auction-scraper-auction-com-xome-hubzu-hero.jpg" width="760" alt="Auction.com, Xome and Hubzu foreclosure auction listings merged into one clean, deduplicated spreadsheet with bids, discount and days to auction" /></a>
 
-**[Auction.com + Xome + Hubzu Foreclosure Scraper](https://apify.com/kazkn/foreclosure-auction-listings)** is an Apify Actor that puts US foreclosure, bank-owned (REO) and short-sale auction listings from Auction.com, Hubzu and Xome into one spreadsheet. Homes listed on several sites are merged into one row, with bids, estimated value, discount and days to auction.
+**[Auction.com + Xome + Hubzu Foreclosure Scraper](https://apify.com/kazkn/foreclosure-auction-listings?fpr=8fp2od)** is an Apify Actor that puts US foreclosure, bank-owned (REO) and short-sale auction listings from Auction.com, Hubzu and Xome into one spreadsheet. Homes listed on several sites are merged into one row, with bids, estimated value, discount and days to auction.
 
 To our knowledge, none of Auction.com, Xome or Hubzu offers an official, public, self-serve API for listings. This Actor gives you one: run it from the Apify Console, the Apify API, the Python or JavaScript client, or an AI agent through the Apify MCP server.
 
@@ -26,7 +26,7 @@ Pay per result: **$3.00 per 1,000 listings** plus $0.005 per run start. No subsc
 
 ## Start
 
-Open the Actor on the Apify Store: **https://apify.com/kazkn/foreclosure-auction-listings**
+Open the Actor on the Apify Store: **https://apify.com/kazkn/foreclosure-auction-listings?fpr=8fp2od**
 
 Example input:
 
