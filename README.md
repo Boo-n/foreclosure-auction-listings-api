@@ -12,7 +12,8 @@ To our knowledge, none of Auction.com, Xome or Hubzu offers an official, public,
 - One row per property, even when it is listed on two or three sites
 - Starting bid, current bid, estimated opening bid (when the site publishes one), estimated value, discount and days to auction
 - Sale type, occupancy as reported by the site, beds, baths, size, auction dates (UTC) and the listing link
-- New-and-changed listings mode for daily monitoring
+- Search by state, county, city or ZIP code; the most precise place wins (TX + Harris County, TX gives Harris County only)
+- New-and-changed listings mode for daily monitoring: new, rescheduled, repriced, and no longer listed (ended, sold, cancelled or withdrawn)
 - A clear status for each site in every run, so a missing site never goes unnoticed
 - Export to CSV, Excel, JSON or Google Sheets, or read the results through the API
 
@@ -32,7 +33,7 @@ Example input:
 
 ```json
 {
-  "states": ["TX"],
+  "counties": ["Harris County, TX"],
   "maxResults": 100
 }
 ```
